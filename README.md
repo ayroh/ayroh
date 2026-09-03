@@ -6,10 +6,13 @@
 ![linkedin_socialnetwork_17441](https://user-images.githubusercontent.com/76924597/154782386-eb759090-af59-44c9-990c-e23ad3129eac.png)
 [LinkedIn](https://www.linkedin.com/in/bilal-yal%C3%A7%C4%B1nkaya-73623a194)
 
-![microsoft_office_outlook_logo_icon_145721](https://user-images.githubusercontent.com/76924597/154799115-42682fa7-d11c-4a8c-a873-93168d021cad.png)
+![microsoft_office_outlook_logo_icon_145721](https://user-images.githubusercontent.com/76924597/154799115-42682fa7-d11c-4a8c-a873-93168d021cad.png) 
 bilal.y.k@hotmail.com
 
+<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/7e67d336-93ba-4466-9e9a-d46144985caa" /> [itch.io](https://itch.io/profile/ayroh)
+
 Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGiFW6MBxv4m8KOZ0hI-i3WJT?usp=drive_link)
+
 
 <!--Word Scrapper and Blue Blast: [Google Play](https://play.google.com/store/apps/dev?id=7664377097964883174)-->
 
@@ -163,7 +166,7 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 
 
 
-# Homeworks
+# Various Projects
 
 &emsp;&emsp;[Geometric Art Using Hankin's Method | Encapsulated PostScript | C](https://github.com/ayroh/C/tree/main/Term%20Project)
 
