@@ -151,15 +151,6 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 <img src="https://github.com/ayroh/ayroh/assets/76924597/8c4c0fc2-77e1-4ddd-818c-c09ca9a56156" width="200">
 <img src="https://github.com/ayroh/ayroh/assets/76924597/da5cb8ea-adb4-4a02-82c0-6753b587fcbf" width="200">
 
-<br /><br />
-<br /><br />&emsp;&emsp;[Sumo.io](https://github.com/ayroh/Sumo.io-Clone)
-
-    Sumo.io Clone
-
-<img src="https://github.com/ayroh/ayroh/assets/76924597/6d027d5b-3189-4108-a7a2-0a03b5778e58" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/8c22764a-b193-426a-9244-0ac7e49c5e8d" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/12bc6ddb-992a-4098-83e5-b82bae673988" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/37f388b5-0aef-4d52-b133-29218a2f1362" width="200">
 
 
 
