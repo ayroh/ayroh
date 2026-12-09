@@ -18,36 +18,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-# Current Projects
 
-<table style="border: none;">
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/a870463e-f46a-457e-9e91-fcbda8e6ebdb" width="300"></td>
-    <td style="border: none; text-align: right;">
-      <a href="https://github.com/ayroh/Tycoon">Idle Tycoon Game</a><br><br>
-      Guide Algorithm         +<br>
-      Visitor Algorithm       +<br>
-      Pathfinder Algorithm    +<br>
-      Abstract Pool Manager   +<br>
-      Camera Movement         +<br>
-      Exhibition Algorithm    +<br>
-      Exhibition Cost Math    +<br>
-      Exhibition Upgrade Menu +<br>
-      Next: 3D Models
-    </td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/233407bf-f6f0-45cd-9aac-dc40ae862fb3" width="300"></td>
-    <td style="border: none; text-align: right;">
-      <a href="https://github.com/ayroh/German-Vocabulary">German Vocabulary Game</a><br><br>
-      Adding New Words         +<br>
-      Puzzle Algorithm         +<br>
-      Swipe Gestures           +<br>
-    </td>
-  </tr>
-</table>
-
-<br /><br />
 # Mind Drawer Works
 
 Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
@@ -56,6 +27,21 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 <br /><br />
 # Featured Works
 
+&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - [Itch.io](https://ayroh.itch.io/tycoon) 
+
+    Trapped Tycoon - Idle Tycoon Game
+    Custom Pathfinding Algorithm
+    Abstract Pool & Factory Manager
+    OOP Menu & UI System
+    OOP Guide & Visitor Classes
+    Upgrade Mathematics
+
+<img src="https://github.com/user-attachments/assets/b9069691-6d17-4acc-bc06-8060d57f47f3" width="200">
+<img src="https://github.com/user-attachments/assets/7c9bca93-fc6e-4814-bc86-5e86431505ed" width="200">
+<img src="https://github.com/user-attachments/assets/cb936bbb-1d57-4149-9774-21cbb83d42de" width="200">
+<img src="https://github.com/user-attachments/assets/216f21f0-9840-479e-a4f4-fb3f8171bf48" width="200">
+
+<br /><br />
 
 &emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGiFW6MBxv4m8KOZ0hI-i3WJT?usp=drive_link) 
 <!--[Google Play](https://play.google.com/store/apps/details?id=com.MoteInTheEye.WordScrapper)-->
