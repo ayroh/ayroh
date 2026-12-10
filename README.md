@@ -17,12 +17,38 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
+![Gif](https://github.com/user-attachments/assets/d8c85b08-2272-4a01-b7b4-51c7e2de302b)
 
 # Featured Works
 
 &emsp;&emsp;Busbar Cable Installation - Unity (Developed at Mind Drawer) - 16 Months
 
     Tablet
+
+<table style="border: none;">
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/a43965e6-bad6-4757-963c-c15df7783ef7" width="300"></td>
+    <td style="border: none; text-align: right;">
+      <strong>Idle Tycoon Game </strong> <br><br>
+      Guide Algorithm         +<br>
+      Visitor Algorithm       +<br>
+      Camera Movement         +<br>
+      Exhibition Algorithm    +<br>
+      Exhibition Upgrade Menu +<br>
+      Next: 3D Models
+    </td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/233407bf-f6f0-45cd-9aac-dc40ae862fb3" width="300"></td>
+    <td style="border: none; text-align: right;">
+      <strong>German Vocabulary Game </strong> <br><br>
+      Adding New Words         +<br>
+      Puzzle Algorithm         +<br>
+      Swipe Gestures           +<br>
+    </td>
+  </tr>
+</table>
+
 
 <img src="https://github.com/user-attachments/assets/a0a12d73-870e-44aa-b201-74d637d194da" width="450">
 <img src="https://github.com/user-attachments/assets/a5b996c4-ee7a-4726-80f4-709ee4aeb008" width="450">
