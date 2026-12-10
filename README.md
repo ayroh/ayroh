@@ -104,14 +104,6 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <br /><br />
 
     
-&emsp;&emsp;[Rubiks Tiles - Rhythm Game](https://github.com/ayroh/Rubiks-Tiles-Rhythm-Game)
-
-    Rhythm Game that Player Completes Rubiks Cube with Rhythm
-
-&emsp;&emsp;[Top-Down Mobile Shooter Game | Unity | C#](https://github.com/ayroh/Shooter-Impact-Mobile-Game)
-
-    Top-Down Mobile Shooter Game as a School Project using Unity Engine
-    
 &emsp;&emsp;[HLSL Shaders](https://github.com/ayroh/My-Shaders)
 
     HLSL Shaders from my Shader practices
