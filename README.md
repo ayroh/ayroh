@@ -29,10 +29,10 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
     OOP Modular Weapon System
     
 
-<img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="500">
-<img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="500">
-<img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="500">
-<img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="500">
+<img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="450">
+<img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="450">
+<img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="450">
+<img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="450">
 
 <br /><br />
 
