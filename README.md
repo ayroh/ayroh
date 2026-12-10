@@ -21,6 +21,55 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 # Featured Works
 
+&emsp;&emsp;Busbar Cable Installation - Unity (Developed at Mind Drawer) - 16 Months
+
+    Tablet
+
+<img src="https://github.com/user-attachments/assets/a0a12d73-870e-44aa-b201-74d637d194da" width="450">
+<img src="https://github.com/user-attachments/assets/a5b996c4-ee7a-4726-80f4-709ee4aeb008" width="450">
+<img src="https://github.com/user-attachments/assets/88fbb356-d4fe-40a7-91d0-46018b08bf8a" width="450">
+<img src="https://github.com/user-attachments/assets/1babb67f-0ebd-4633-8899-2c5160b4157e" width="450">
+
+    Various mini-games
+    
+
+<img src="https://github.com/user-attachments/assets/1cb67542-b0d3-4f04-8f13-5d4de5d5ebac" width="450">
+<img src="https://github.com/user-attachments/assets/279d6ef2-1abb-49a6-8c86-32eea624aea9" width="450">
+<img src="https://github.com/user-attachments/assets/34285c38-8ed9-45c9-bf45-4bd10bd165b5" width="450">
+<img src="https://github.com/user-attachments/assets/3b711d4e-7bdf-4531-bacc-d20f29cde078" width="450">
+<img src="https://github.com/user-attachments/assets/8c6ccd6a-2874-4f18-b7a4-a31e30f219ec" width="450">
+<img src="https://github.com/user-attachments/assets/57e0f602-fb2f-44fc-963d-130ae0c1ee7b" width="450">
+
+    Mecha Brawler - Fight Game
+    Walkable Wall & Ceiling
+    Local Split-Screen Multiplayer
+    OOP Modular Weapon System
+    
+<img src="https://github.com/user-attachments/assets/668fc163-9b8d-4ba5-91c2-e11d2b32991f" width="450">
+<img src="https://github.com/user-attachments/assets/0256691d-1fc4-4d47-b763-2533b2069d56" width="450">
+<img src="https://github.com/user-attachments/assets/f39a0dbf-3d54-4f87-95b1-a8b57ba3571c" width="450">
+<img src="https://github.com/user-attachments/assets/7125e844-17ef-496d-a9a4-d706802c25a5" width="450">
+
+
+
+<br /><br />
+
+&emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months
+
+    Mecha Brawler - Fight Game
+    Walkable Wall & Ceiling
+    Local Split-Screen Multiplayer
+    OOP Modular Weapon System
+    
+
+<img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="450">
+<img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="450">
+<img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="450">
+<img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="450">
+
+
+<br /><br />
+
 &emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project) - 4 Months
 
     Mecha Brawler - Fight Game
@@ -33,6 +82,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="450">
 <img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="450">
 <img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="450">
+
 
 <br /><br />
 
