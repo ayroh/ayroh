@@ -20,9 +20,25 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 # Featured Works
 
-&emsp;&emsp;Busbar Cable Installation - Unity (Developed at Mind Drawer) - 16 Months
+&emsp;&emsp;Busbar Cable Installation - Unity (Developed at Mind Drawer) - 16 Months (2024)
 
-    Tablet
+    Co-developed a 3D educational game as one of two engineers
+    
+    Heavily optimized for mobile phones
+    Various systems such as:
+    - 3D Drag&Drop
+    - Quest based Save&Load 
+    - Timeline for cutscenes
+    - Music & SFX Manager
+    - Rope physics using ObiRope
+    - Voice Dubbing Manager
+
+<img src="https://github.com/user-attachments/assets/724f536a-4d37-44a0-bcc7-1e23fa773b6d" width="700">
+    
+    Singleton Tablet
+    Handling smooth scene transitions
+    Pause menu operations: Video player, Settings, Dictionary
+    
 
 <img src="https://github.com/user-attachments/assets/68efff19-78c0-46fc-a170-f763c8fc7440" width="700">
 
@@ -32,7 +48,10 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <img src="https://github.com/user-attachments/assets/88fbb356-d4fe-40a7-91d0-46018b08bf8a" width="450">
 <img src="https://github.com/user-attachments/assets/1babb67f-0ebd-4633-8899-2c5160b4157e" width="450">
 -->
+
     Various mini-games
+    OOP implemented, considered countless of edge-cases and bugs
+    
 
 <img src="https://github.com/user-attachments/assets/053bb6be-e45a-4240-becc-d1ddb3feedd8" width="700">
 
@@ -44,13 +63,6 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <img src="https://github.com/user-attachments/assets/8c6ccd6a-2874-4f18-b7a4-a31e30f219ec" width="450">
 <img src="https://github.com/user-attachments/assets/57e0f602-fb2f-44fc-963d-130ae0c1ee7b" width="450">
 -->
-    Mecha Brawler - Fight Game
-    Walkable Wall & Ceiling
-    Local Split-Screen Multiplayer
-    OOP Modular Weapon System
-
-
-<img src="https://github.com/user-attachments/assets/724f536a-4d37-44a0-bcc7-1e23fa773b6d" width="700">
 
 <!--
 <img src="https://github.com/user-attachments/assets/668fc163-9b8d-4ba5-91c2-e11d2b32991f" width="450">
@@ -62,9 +74,15 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months
+&emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months (2025)
 
-    Tablet
+    Managed 3D asset optimization for a VR application
+    
+    Remodeling high-poly models in Blender and preparing them for optimized VR setup
+    Custom shaders for seamless fade-LOD and removing unused properties to reach desired FPS on VR
+    Light placement of 2 different scenes in order to make every detail seen
+    
+    
 
 <img src="https://github.com/user-attachments/assets/e97cf56b-3cbe-4dda-9d3e-43ffd9002c91" width="700">
 
@@ -74,8 +92,6 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <img src="https://github.com/user-attachments/assets/d69b02b3-6b88-4b10-8a22-17c8cf4cd7de" width="450">
 <img src="https://github.com/user-attachments/assets/e656cd3d-50e9-4d16-bd95-5e50162154a2" width="450">
 -->
-
-    Various mini-games
 
 <img src="https://github.com/user-attachments/assets/e0963d1f-0aa2-4226-82c1-b97d95670aa1" width="700">
 
@@ -89,7 +105,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project) - 4 Months
+&emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project) - 4 Months (2026)
 
     Mecha Brawler - Fight Game
     Walkable Wall & Ceiling
@@ -107,7 +123,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - Unity  - 5 Months - [Itch.io](https://ayroh.itch.io/tycoon) 
+&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - Unity  - 5 Months (2024) - [Itch.io](https://ayroh.itch.io/tycoon) 
 
     Trapped Tycoon - Idle Tycoon Game
     Custom Pathfinding Algorithm
@@ -123,23 +139,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - Unity - 1.5 Months - [Itch.io](https://ayroh.itch.io/wordscrapper) 
-
-    Word Scrapper - Word Puzzle Game
-    Firebase - Word and Description Database
-    DoTween - Fall Operations & Animations
-    Pooling - Tiles, Particles
-    Animation & SFX
-
-<img src="https://github.com/ayroh/ayroh/assets/76924597/4333f0a5-29bd-4b56-8cfd-2fe38217686c" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/cbd0e6b1-f418-4416-9260-e4e7ecace5d9" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/35e8aac7-7d98-4718-a2a5-08ef283f1726" width="200">
-<img src="https://github.com/ayroh/ayroh/assets/76924597/7da4be4e-f8e0-4d39-a75c-eccfaf6f798e" width="200">
-
-
-<br /><br />
-
-&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - Unity - 1 Month - [Itch.io](https://ayroh.itch.io/blue-blast)
+&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - Unity - 1 Month (2023) - [Itch.io](https://ayroh.itch.io/blue-blast)
 
     Blue Blast - Match 2 Puzzle Game
     Unity Ads Initialized
@@ -157,7 +157,22 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity - 4 Months
+&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - Unity - 1.5 Months (2022) - [Itch.io](https://ayroh.itch.io/wordscrapper) 
+
+    Word Scrapper - Word Puzzle Game
+    Firebase - Word and Description Database
+    DoTween - Fall Operations & Animations
+    Pooling - Tiles, Particles
+    Animation & SFX
+
+<img src="https://github.com/ayroh/ayroh/assets/76924597/4333f0a5-29bd-4b56-8cfd-2fe38217686c" width="200">
+<img src="https://github.com/ayroh/ayroh/assets/76924597/cbd0e6b1-f418-4416-9260-e4e7ecace5d9" width="200">
+<img src="https://github.com/ayroh/ayroh/assets/76924597/35e8aac7-7d98-4718-a2a5-08ef283f1726" width="200">
+<img src="https://github.com/ayroh/ayroh/assets/76924597/7da4be4e-f8e0-4d39-a75c-eccfaf6f798e" width="200">
+
+<br /><br />
+
+&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity (2023) - 4 Months
 
     Fortrex: Color Duels - Casual RTS Game
     Multiplayer with PUN 2
