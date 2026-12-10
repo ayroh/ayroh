@@ -19,15 +19,24 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <br /><br />
 
 
-# Mind Drawer Works
-
-Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
-
-[![YouTube](https://github.com/user-attachments/assets/7f9e597f-06ba-4dd7-83b1-d7d782e22fa2)](https://www.youtube.com/watch?v=WyByATQEe18)
-<br /><br />
 # Featured Works
 
-&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - [Itch.io](https://ayroh.itch.io/tycoon) 
+&emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project)
+
+    Mecha Brawler - Fight Game
+    Walkable Wall & Ceiling
+    Local Split-Screen Multiplayer
+    OOP Modular Weapon System
+    
+
+<img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="500">
+<img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="500">
+<img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="500">
+<img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="500">
+
+<br /><br />
+
+&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - Unity - [Itch.io](https://ayroh.itch.io/tycoon) 
 
     Trapped Tycoon - Idle Tycoon Game
     Custom Pathfinding Algorithm
@@ -43,8 +52,7 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 
 <br /><br />
 
-&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGiFW6MBxv4m8KOZ0hI-i3WJT?usp=drive_link) 
-<!--[Google Play](https://play.google.com/store/apps/details?id=com.MoteInTheEye.WordScrapper)-->
+&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - Unity  - [Itch.io](https://ayroh.itch.io/wordscrapper) 
 
     Word Scrapper - Word Puzzle Game
     Firebase - Word and Description Database
@@ -60,8 +68,7 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 
 <br /><br />
 
-&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGiFW6MBxv4m8KOZ0hI-i3WJT?usp=drive_link)
-<!--[Google Play](https://play.google.com/store/apps/details?id=com.AyrohGames.BlueBlast)-->
+&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - Unity - [Itch.io](https://ayroh.itch.io/blue-blast)
 
     Blue Blast - Match 2 Puzzle Game
     Unity Ads Initialized
@@ -79,7 +86,7 @@ Full Video: [Youtube Link](https://www.youtube.com/watch?v=WyByATQEe18)
 
 <br /><br />
 
-&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game)
+&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity
 
     Fortrex: Color Duels - Casual RTS Game
     Multiplayer with PUN 2
