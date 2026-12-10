@@ -17,7 +17,6 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-![Gif](https://github.com/user-attachments/assets/d8c85b08-2272-4a01-b7b4-51c7e2de302b)
 
 # Featured Works
 
@@ -25,56 +24,40 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
     Tablet
 
-<table style="border: none;">
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/a43965e6-bad6-4757-963c-c15df7783ef7" width="300"></td>
-    <td style="border: none; text-align: right;">
-      <strong>Idle Tycoon Game </strong> <br><br>
-      Guide Algorithm         +<br>
-      Visitor Algorithm       +<br>
-      Camera Movement         +<br>
-      Exhibition Algorithm    +<br>
-      Exhibition Upgrade Menu +<br>
-      Next: 3D Models
-    </td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/233407bf-f6f0-45cd-9aac-dc40ae862fb3" width="300"></td>
-    <td style="border: none; text-align: right;">
-      <strong>German Vocabulary Game </strong> <br><br>
-      Adding New Words         +<br>
-      Puzzle Algorithm         +<br>
-      Swipe Gestures           +<br>
-    </td>
-  </tr>
-</table>
+<img src="https://github.com/user-attachments/assets/68efff19-78c0-46fc-a170-f763c8fc7440" width="700">
 
-
+<!--
 <img src="https://github.com/user-attachments/assets/a0a12d73-870e-44aa-b201-74d637d194da" width="450">
 <img src="https://github.com/user-attachments/assets/a5b996c4-ee7a-4726-80f4-709ee4aeb008" width="450">
 <img src="https://github.com/user-attachments/assets/88fbb356-d4fe-40a7-91d0-46018b08bf8a" width="450">
 <img src="https://github.com/user-attachments/assets/1babb67f-0ebd-4633-8899-2c5160b4157e" width="450">
-
+-->
     Various mini-games
-    
 
+<img src="https://github.com/user-attachments/assets/053bb6be-e45a-4240-becc-d1ddb3feedd8" width="700">
+
+<!--
 <img src="https://github.com/user-attachments/assets/1cb67542-b0d3-4f04-8f13-5d4de5d5ebac" width="450">
 <img src="https://github.com/user-attachments/assets/279d6ef2-1abb-49a6-8c86-32eea624aea9" width="450">
 <img src="https://github.com/user-attachments/assets/34285c38-8ed9-45c9-bf45-4bd10bd165b5" width="450">
 <img src="https://github.com/user-attachments/assets/3b711d4e-7bdf-4531-bacc-d20f29cde078" width="450">
 <img src="https://github.com/user-attachments/assets/8c6ccd6a-2874-4f18-b7a4-a31e30f219ec" width="450">
 <img src="https://github.com/user-attachments/assets/57e0f602-fb2f-44fc-963d-130ae0c1ee7b" width="450">
-
+-->
     Mecha Brawler - Fight Game
     Walkable Wall & Ceiling
     Local Split-Screen Multiplayer
     OOP Modular Weapon System
-    
+
+
+<img src="https://github.com/user-attachments/assets/724f536a-4d37-44a0-bcc7-1e23fa773b6d" width="700">
+
+<!--
 <img src="https://github.com/user-attachments/assets/668fc163-9b8d-4ba5-91c2-e11d2b32991f" width="450">
 <img src="https://github.com/user-attachments/assets/0256691d-1fc4-4d47-b763-2533b2069d56" width="450">
 <img src="https://github.com/user-attachments/assets/f39a0dbf-3d54-4f87-95b1-a8b57ba3571c" width="450">
 <img src="https://github.com/user-attachments/assets/7125e844-17ef-496d-a9a4-d706802c25a5" width="450">
-
+-->
 
 
 <br /><br />
@@ -82,20 +65,26 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 &emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months
 
     Tablet
-    
+
+<img src="https://github.com/user-attachments/assets/e97cf56b-3cbe-4dda-9d3e-43ffd9002c91" width="700">
+
+<!--
 <img src="https://github.com/user-attachments/assets/6ad3f75b-652f-4551-bf88-2d0adcf6f170" width="450">
 <img src="https://github.com/user-attachments/assets/2acf9b95-8772-4e1b-a734-42b0482136ec" width="450">
 <img src="https://github.com/user-attachments/assets/d69b02b3-6b88-4b10-8a22-17c8cf4cd7de" width="450">
 <img src="https://github.com/user-attachments/assets/e656cd3d-50e9-4d16-bd95-5e50162154a2" width="450">
-
+-->
 
     Various mini-games
-    
+
+<img src="https://github.com/user-attachments/assets/e0963d1f-0aa2-4226-82c1-b97d95670aa1" width="700">
+
+<!--    
 <img src="https://github.com/user-attachments/assets/21871ee0-32ba-482c-b19c-ad9d25968118" width="450">
 <img src="https://github.com/user-attachments/assets/f60314e1-6277-4982-96c1-b81f9e9e1cb8" width="450">
 <img src="https://github.com/user-attachments/assets/a7dede30-d60b-4ff3-8484-3af9a86060e1" width="450">
 <img src="https://github.com/user-attachments/assets/b0706039-f5f4-4628-a110-3facc43e7cd8" width="450">
-
+-->
 
 
 <br /><br />
@@ -106,13 +95,15 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
     Walkable Wall & Ceiling
     Local Split-Screen Multiplayer
     OOP Modular Weapon System
-    
 
+<img src="https://github.com/user-attachments/assets/e06a2935-2261-4a2d-9ac8-cc0eb8070d6e" width="700">
+
+<!--
 <img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="450">
 <img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="450">
 <img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="450">
 <img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="450">
-
+-->
 
 <br /><br />
 
