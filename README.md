@@ -172,6 +172,12 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
+&emsp;&emsp;[HLSL Shaders](https://github.com/ayroh/My-Shaders)
+
+    HLSL Shaders from my Shader practices
+
+    
+<!--
 &emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity (2023) - 4 Months
 
     Fortrex: Color Duels - Casual RTS Game
@@ -190,10 +196,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 <br /><br />
 
     
-&emsp;&emsp;[HLSL Shaders](https://github.com/ayroh/My-Shaders)
 
-    HLSL Shaders from my Shader practices
-    
 # Game Clones
 &emsp;&emsp;[Geometry Dash](https://github.com/ayroh/Geometry-Dash-Clone)
 
@@ -265,6 +268,8 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 &emsp;&emsp;[All Possible Orientations of L Shaped Pipes at 8x8 Field | C](https://github.com/ayroh/C/tree/main/Homework%208)
 
     C code that finds all possible orientations of L Shaped pipes to fill 8x8 field
+
+-->
 
 &emsp;&emsp;[Heap Structure Inside Binary Search Tree | Java](https://github.com/ayroh/Java/tree/main/Homework%204)
 
