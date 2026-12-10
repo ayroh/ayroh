@@ -24,7 +24,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
     Co-developed a 3D educational game as one of two engineers
     
-    Heavily optimized for mobile phones
+    Heavily optimized for low-end mobile phones
     Various systems such as:
     - 3D Drag&Drop
     - Quest based Save&Load 
@@ -77,9 +77,10 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 &emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months (2025)
 
     Managed 3D asset optimization for a VR application
+    75 stable FPS on Meta Quest 3
     
     Remodeling high-poly models in Blender and preparing them for optimized VR setup
-    Custom shaders for seamless fade-LOD and removing unused properties to reach desired FPS on VR
+    Custom shaders for seamless fade-LOD and removing unused properties to reach 75 FPS on VR
     Light placement of 2 different scenes in order to make every detail seen
     
     
