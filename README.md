@@ -21,7 +21,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 # Featured Works
 
-&emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project)
+&emsp;&emsp;Mecha Brawler - Unreal Engine (Group Project) - 4 Months
 
     Mecha Brawler - Fight Game
     Walkable Wall & Ceiling
@@ -36,7 +36,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - Unity - [Itch.io](https://ayroh.itch.io/tycoon) 
+&emsp;&emsp;[Trapped Tycoon](https://github.com/ayroh/Tycoon) - Unity  - 5 Months - [Itch.io](https://ayroh.itch.io/tycoon) 
 
     Trapped Tycoon - Idle Tycoon Game
     Custom Pathfinding Algorithm
@@ -52,7 +52,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - Unity  - [Itch.io](https://ayroh.itch.io/wordscrapper) 
+&emsp;&emsp;[Word Scrapper](https://github.com/ayroh/Word-Scrapper) - Unity - 1.5 Months - [Itch.io](https://ayroh.itch.io/wordscrapper) 
 
     Word Scrapper - Word Puzzle Game
     Firebase - Word and Description Database
@@ -68,7 +68,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - Unity - [Itch.io](https://ayroh.itch.io/blue-blast)
+&emsp;&emsp;[Blue Blast](https://github.com/ayroh/BlueBlast) - Unity - 1 Month - [Itch.io](https://ayroh.itch.io/blue-blast)
 
     Blue Blast - Match 2 Puzzle Game
     Unity Ads Initialized
@@ -86,7 +86,7 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 <br /><br />
 
-&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity
+&emsp;&emsp;[Fortrex: Color Duels](https://github.com/ayroh/Multiplayer-RTS-Game) - Unity - 4 Months
 
     Fortrex: Color Duels - Casual RTS Game
     Multiplayer with PUN 2
