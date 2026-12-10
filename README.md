@@ -14,7 +14,6 @@ bilal.y.k@hotmail.com
 Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGiFW6MBxv4m8KOZ0hI-i3WJT?usp=drive_link)
 
 
-<!--Word Scrapper and Blue Blast: [Google Play](https://play.google.com/store/apps/dev?id=7664377097964883174)-->
 
 <br /><br />
 
@@ -56,16 +55,21 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 &emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months
 
-    Mecha Brawler - Fight Game
-    Walkable Wall & Ceiling
-    Local Split-Screen Multiplayer
-    OOP Modular Weapon System
+    Tablet
     
+<img src="https://github.com/user-attachments/assets/6ad3f75b-652f-4551-bf88-2d0adcf6f170" width="450">
+<img src="https://github.com/user-attachments/assets/2acf9b95-8772-4e1b-a734-42b0482136ec" width="450">
+<img src="https://github.com/user-attachments/assets/d69b02b3-6b88-4b10-8a22-17c8cf4cd7de" width="450">
+<img src="https://github.com/user-attachments/assets/e656cd3d-50e9-4d16-bd95-5e50162154a2" width="450">
 
-<img src="https://github.com/user-attachments/assets/13a55a0a-888c-407a-bee6-b40822327744" width="450">
-<img src="https://github.com/user-attachments/assets/9c9af936-ed53-470a-a48a-a5a2cd569f5e" width="450">
-<img src="https://github.com/user-attachments/assets/81702185-ffbb-407c-8b1e-00ef9d5bbfba" width="450">
-<img src="https://github.com/user-attachments/assets/9d5fa21c-f06a-46fc-ac71-25e4dacf3ecc" width="450">
+
+    Various mini-games
+    
+<img src="https://github.com/user-attachments/assets/21871ee0-32ba-482c-b19c-ad9d25968118" width="450">
+<img src="https://github.com/user-attachments/assets/f60314e1-6277-4982-96c1-b81f9e9e1cb8" width="450">
+<img src="https://github.com/user-attachments/assets/a7dede30-d60b-4ff3-8484-3af9a86060e1" width="450">
+<img src="https://github.com/user-attachments/assets/b0706039-f5f4-4628-a110-3facc43e7cd8" width="450">
+
 
 
 <br /><br />
