@@ -76,12 +76,12 @@ Download APKs: [Google Drive](https://drive.google.com/drive/folders/1gt929S-dGi
 
 &emsp;&emsp;Fair VR Installation - Unity (Developed at Mind Drawer) - 12 Months (2025)
 
-    Managed 3D asset optimization for a VR application
+    Solo Project - Managed 3D asset optimization for a VR application
     75 stable FPS on Meta Quest 3
     
-    Remodeling high-poly models in Blender and preparing them for optimized VR setup
+    3D Modeling in Blender, UV mapping for the lightmaps and preparing them for optimized VR setup
     Custom shaders for seamless fade-LOD and removing unused properties to reach 75 FPS on VR
-    Light placement of 2 different scenes in order to make every detail seen
+    Light design for the 2 different scenes
     
     
 
